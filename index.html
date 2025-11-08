@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrap" role="application" aria-label="Weather application">
+    <header class="app-head">
+      <div class="logo">
+        <div class="dot">W</div>
+        <div>
+          <h1>Weather App</h1>
+        </div>
+      </div>
+    </header>
+
+    <div class="search" role="search">
+      <input id="cityInput" type="text" placeholder="Enter city, e.g. Karachi" aria-label="City name" />
+      <button id="searchBtn" aria-label="Search weather">Search</button>
+    </div>
+
+    <div id="resultArea">
+      <div class="center-empty" id="welcome">
+        <div style="font-weight:700;font-size:18px;margin-bottom:8px">
+          Search a city to view weather
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:14px" class="meta">
+      <div id="lastUpdated">—</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
